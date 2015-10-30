@@ -6,5 +6,8 @@
 * 尽量减少第三方框架的引入，提高源代码的透明度与可控
 
 ## 解决方案：
-* 建立三个分支，master放置个人Blog静态文件，tools放置项目集成与部署工具，source放置markdown文件源
+* 建立三个分支:
+ * master放置个人Blog静态文件
+ * tools放置项目集成与部署工具
+ * source放置markdown文件源
 * 使用gulp进行项目的集成与部署,使用npm和bower来依赖框架
